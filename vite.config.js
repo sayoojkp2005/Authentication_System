@@ -5,6 +5,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/Authentication_System/',
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',

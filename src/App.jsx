@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { HashRouter, Routes, Route, Navigate } from "react-router-dom";
 
 import { AuthProvider } from "./contexts/AuthContext";
 import { useAuth } from "./contexts/useAuth";
@@ -28,7 +28,7 @@ function App() {
 
     <AuthProvider>
 
-      <BrowserRouter>
+      <HashRouter>
 
         <Routes>
 
@@ -49,7 +49,7 @@ function App() {
 
         </Routes>
 
-      </BrowserRouter>
+      </HashRouter>
 
     </AuthProvider>
 
